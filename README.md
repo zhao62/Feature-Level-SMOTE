@@ -34,7 +34,7 @@ Synthesizing minority samples directly in the original overlapping space via con
 
 ---
 
-## 🧠 Methodology Overview (Feature-level SMOTE)
+## ⚙️ Methodology Overview (Feature-level SMOTE)
 
 To simultaneously resolve **class imbalance** and **inter-class overlap** in multivariate time series, **Feature-level SMOTE** operates in three stages:
 
